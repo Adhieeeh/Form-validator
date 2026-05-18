@@ -3,4 +3,7 @@
 Simple client side form validation. Check required, length, email and password match
 
 
-Project Specifications
+ * Project Specifications
+     Create form UI
+
+
